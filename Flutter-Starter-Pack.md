@@ -16,6 +16,6 @@ Partie 2 : https://codelabs.developers.google.com/codelabs/first-flutter-app-pt2
 
 ## 3 - Pour devenir un vrai pro - un petit projet complet
 Après ce tutorial, tu seras un vrai pro :
-https://www.youtube.com/watch?v=M0OwOYPFkrM
+https://youtu.be/svQOxQde0bg
 
 GG, ça mérite une médaille (de bronze) 🥉  
